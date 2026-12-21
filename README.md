@@ -1,6 +1,6 @@
 # VARIUM 推荐实验
 
-复现选题 59《VARIUM: Variational Autoencoder for Multi-Interest Representation with Inter-User Memory》（WSDM 2025），并在 ReChorus 上和 BPRMF、NeuMF 比较。以作者公开实现的 VALID 编码器为依据，复现论文中的 VARIUM-V。实验使用 ReChorus 2.0 默认分支，起始提交为 `c164ec4303cc20ddcfbd1b57de366a481811d1e5`，作者实现的参考提交为 `3270dd9b099730945e6ec70a39ed67eeac4ca21a`。
+复现选题 59《VARIUM: Variational Autoencoder for Multi-Interest Representation with Inter-User Memory》（WSDM 2025），并在 ReChorus 上和 BPRMF、NeuMF 比较。以作者公开实现的 VALID 编码器为依据，复现论文中的 VARIUM-V。实验使用 ReChorus 2.0 默认分支。
 
 - [论文](https://doi.org/10.1145/3701551.3703558)
 - [VARIUM 作者实现](https://github.com/PreferredAI/VARIUM/tree/3270dd9b099730945e6ec70a39ed67eeac4ca21a)
